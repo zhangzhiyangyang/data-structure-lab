@@ -36,6 +36,7 @@ data-structure-lab
 - [x] B 树与 B+ 树
 - [x] 动态规划初探与 01 背包问题
 - [x] Floyd 算法及复杂度分析
+- [x] KMP 算法
 
 ## 编译方式
 
